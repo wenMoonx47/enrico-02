@@ -34,8 +34,9 @@ export const projects: ProjectExtra[] = [
     solution:
       'Built a NestJS microservice exposing the AI triage layer via gRPC to the main platform. Integrated GPT-4 Turbo + RAG with Pinecone vector search for real-time policy retrieval. Used Redis to cache frequent query embeddings and FastAPI as a lightweight inference proxy, cutting API round-trips by 60%. Kafka topics fan out resolved tickets to downstream analytics pipelines.',
     images: [
-      { src: '/images/project-ai-support.webp', alt: 'Kueski app home screen' },
-      { src: '/images/project-ai-copilot.webp', alt: 'Kueski personal loan flow' },
+      { src: '/images/kueski-app-home.webp', alt: 'Kueski app home screen' },
+      { src: '/images/kueski-loan.webp', alt: 'Kueski personal loan flow' },
+      { src: '/images/kueski-pay.webp', alt: 'KueskiPay B2B merchant portal' },
     ],
     metrics: [
       { value: '40%', label: 'Ticket volume reduced' },
@@ -61,7 +62,8 @@ export const projects: ProjectExtra[] = [
       'Designed an event-driven data pipeline: Kafka producers publish loan events from the core banking service; a NestJS consumer aggregates and writes to Redis time-series. The frontend subscribes via WebSocket gateway for sub-second updates. Replaced static charts with interactive Recharts panels with drill-down to individual loan cohorts, all backed by a PostgreSQL read replica for historical queries.',
     images: [
       { src: '/images/project-financial-dashboard.webp', alt: 'KueskiPay merchant dashboard' },
-      { src: '/images/project-ai-support.webp', alt: 'Kueski analytics overview' },
+      { src: '/images/kueski-app-home.webp', alt: 'Kueski analytics overview' },
+      { src: '/images/kueski-loan.webp', alt: 'Kueski loan flow UI' },
     ],
     metrics: [
       { value: '35%', label: 'Page load improvement' },
@@ -87,8 +89,9 @@ export const projects: ProjectExtra[] = [
       'Migrated hot-path query services from Node.js to Go (Gin) for 3× throughput on CPU-bound workloads. Introduced Kafka as the event backbone for async job dispatch, replacing brittle direct service calls. Built an Elasticsearch index over the query audit log enabling full-text search and real-time analytics. Unified OAuth2/OIDC authentication across all services via a shared Passport.js middleware deployed as a Kubernetes sidecar.',
     images: [
       { src: '/images/project-tooling-platform.jpg', alt: 'Retool builder interface' },
-      { src: '/images/retool-2.png', alt: 'Retool dashboard example' },
-      { src: '/images/retool-3.png', alt: 'Retool app editor' },
+      { src: '/images/retool-multimodal-01.svg', alt: 'Retool multimodal AI builder' },
+      { src: '/images/retool-multimodal-02.svg', alt: 'Retool workflow automation' },
+      { src: '/images/retool-multimodal-03.svg', alt: 'Retool app deployment' },
     ],
     metrics: [
       { value: '25%', label: 'API latency reduction' },
@@ -114,8 +117,9 @@ export const projects: ProjectExtra[] = [
       'Rebuilt the scheduling, attendance, and employee profile backend as a Django + DRF REST API with a clean PostgreSQL schema. Implemented OAuth2 authentication with PKCE flow and per-tenant permission scopes. On the frontend, replaced legacy state with React Query for server-state synchronisation. Built a shared component library in Storybook cutting new-feature delivery time significantly across teams.',
     images: [
       { src: '/images/project-hr-platform.webp', alt: 'Factorial managers dashboard' },
-      { src: '/images/factorial-2.png', alt: 'Factorial auto scheduling' },
-      { src: '/images/factorial-3.png', alt: 'Factorial admin automation' },
+      { src: '/images/factorial-hr-core.webp', alt: 'Factorial HR core module' },
+      { src: '/images/factorial-scheduling.png', alt: 'Factorial auto scheduling' },
+      { src: '/images/factorial-automation.png', alt: 'Factorial admin automation' },
     ],
     metrics: [
       { value: '25%', label: 'User engagement lift' },
@@ -140,9 +144,10 @@ export const projects: ProjectExtra[] = [
     solution:
       'Built the invoicing, financial control, and inventory modules on the new React + TypeScript architecture from scratch. Integrated REST API data flows with live transaction feeds and real-time account balances. Introduced a shared Storybook component library to enforce consistency, and wrote Jest + React Testing Library unit tests achieving 80% coverage across new modules.',
     images: [
-      { src: '/images/project-accounting.png', alt: 'Holded invoicing module' },
-      { src: '/images/holded-2.png', alt: 'Holded financial control chart' },
-      { src: '/images/holded-3.webp', alt: 'Holded team module' },
+      { src: '/images/holded-hero.webp', alt: 'Holded business management hero' },
+      { src: '/images/holded-home1.png', alt: 'Holded invoicing module' },
+      { src: '/images/holded-home2.png', alt: 'Holded financial control' },
+      { src: '/images/holded-home3.webp', alt: 'Holded team & payroll module' },
     ],
     metrics: [
       { value: '60%', label: 'UI inconsistencies fixed' },
@@ -169,6 +174,7 @@ export const projects: ProjectExtra[] = [
     images: [
       { src: '/images/project-ai-copilot.webp', alt: 'Kueski AI copilot interface' },
       { src: '/images/project-financial-dashboard.webp', alt: 'Kueski analytics dashboard' },
+      { src: '/images/kueski-pay.webp', alt: 'KueskiPay merchant analytics' },
     ],
     metrics: [
       { value: '~30%', label: 'Analyst time saved' },
