@@ -4,10 +4,12 @@ import { motion } from 'framer-motion';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const skillData = {
-  frontend: ['React', 'Next.js', 'Angular', 'AngularJS', 'TypeScript', 'JavaScript (ESNext)', 'HTML5', 'CSS3', 'SCSS/SASS'],
-  backend:  ['Node.js', 'REST APIs', 'GraphQL', 'API Design', 'Authentication Patterns'],
-  cloud:    ['Vercel', 'AWS (basic)', 'CI/CD Pipelines', 'Nx Monorepo', 'Turborepo'],
-  tools:    ['Redux/RTK', 'React Query', 'Zustand', 'NgRx', 'RxJS', 'Jest', 'React Testing Library', 'Cypress', 'Playwright', 'Selenium', 'Vite', 'Webpack', 'Babel', 'ESLint', 'Prettier', 'Storybook', 'Chromatic'],
+  frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript (ESNext)', 'Redux Toolkit', 'React Query', 'Tailwind CSS', 'Material UI', 'Storybook', 'HTML5', 'CSS3'],
+  backend:  ['Node.js', 'Express', 'NestJS', 'Fastify', 'Python', 'FastAPI', 'Django', 'DRF', 'Flask', 'Go', 'Gin', 'Echo', 'Fiber', 'REST APIs', 'GraphQL', 'Apollo', 'gRPC'],
+  cloud:    ['Docker', 'Kubernetes', 'AWS (EC2, S3, RDS)', 'CI/CD Pipelines', 'Nx Monorepo', 'Turborepo', 'Vercel', 'Microservices', 'Serverless'],
+  tools:    ['OpenAPI / Swagger', 'Postman', 'Insomnia', 'Jest', 'React Testing Library', 'Cypress', 'Playwright', 'ESLint', 'Prettier', 'Vite', 'Webpack'],
+  data:     ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'Elasticsearch', 'RabbitMQ', 'Kafka'],
+  auth:     ['JWT', 'OAuth2 / OIDC', 'Passport.js', 'Keycloak', 'CSRF Protection', 'Rate Limiting', 'API Gateway Auth'],
 };
 
 const cats = [
@@ -15,6 +17,8 @@ const cats = [
   { key: 'backend',  accent: '#7C3AED', bg: '#F5F3FF', border: '#DDD6FE', text: '#5B21B6' },
   { key: 'cloud',    accent: '#D97706', bg: '#FFFBEB', border: '#FDE68A', text: '#92400E' },
   { key: 'tools',    accent: '#059669', bg: '#ECFDF5', border: '#A7F3D0', text: '#065F46' },
+  { key: 'data',     accent: '#0891B2', bg: '#ECFEFF', border: '#A5F3FC', text: '#164E63' },
+  { key: 'auth',     accent: '#E11D48', bg: '#FFF1F2', border: '#FECDD3', text: '#9F1239' },
 ];
 
 export default function Skills() {
@@ -25,6 +29,8 @@ export default function Skills() {
     { ...cats[1], label: t.skills.categories.backend,  skills: skillData.backend },
     { ...cats[2], label: t.skills.categories.cloud,    skills: skillData.cloud },
     { ...cats[3], label: t.skills.categories.tools,    skills: skillData.tools },
+    { ...cats[4], label: t.skills.categories.data,     skills: skillData.data },
+    { ...cats[5], label: t.skills.categories.auth,     skills: skillData.auth },
   ];
 
   return (
